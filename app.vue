@@ -191,7 +191,6 @@ function startRealtime() {
 
   eventSource.onmessage = (event) => {
     const update = JSON.parse(event.data)
-    console.log("🚀 ~ startRealtime ~ update:", update)
 
     const string = xmlList.value.find(s => s._id === update._id)
     if (!string) return
